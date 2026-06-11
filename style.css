@@ -1,0 +1,42 @@
+body {
+    font-family: 'Permanent Marker', cursive;
+    background-color: #e6f2e6;
+    margin: 0;
+    padding: 0;
+}
+
+main {
+    max-width: 600px;
+    margin: auto;
+    padding: 20px;
+    text-align: center;
+}
+
+.passo {
+    display: none;
+}
+
+.passo.ativo {
+    display: block;
+}
+
+img {
+    max-width: 150%;
+    border-radius: 50px;
+    margin-bottom: 150px;
+}
+
+button.btn-proximo {
+    background-color: #4CAF50;
+    color: white;
+    padding: 12px 20px;
+    margin: 5px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button.btn-proximo:hover {
+    background-color: #45a049;
+} 
